@@ -151,6 +151,993 @@ nav a:hover {
     background: var(--color-highlight);
 }
 
+/* start.css */
+/* HOW TO LEARN A LETTER INFOGRAPHIC */
+
+.learning-guide {
+    width: 95%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: var(--color-surface);
+    border: 2px solid var(--color-border);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.learning-guide h2 {
+    font-size: var(--font-size-title);
+    margin-top: 0;
+}
+
+.guide-intro {
+    margin-bottom: 30px;
+}
+
+/* FOUR STEPS */
+
+.guide-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.guide-step {
+    background-color: var(--color-secondary);
+    border-radius: 20px;
+    padding: 25px 18px;
+    min-height: 220px;
+}
+
+.step-number {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 55px;
+    height: 55px;
+    background-color: var(--color-highlight);
+    border: 2px solid var(--color-border);
+    border-radius: 50%;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.guide-step h3 {
+    font-size: 1.1rem;
+    margin: 15px 0 10px;
+}
+
+.guide-step p {
+    margin: 0;
+}
+
+/* TEXT EXPLANATION */
+
+.guide-explanation {
+    background-color: var(--color-highlight);
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.guide-explanation h3 {
+    margin-top: 0;
+}
+
+/* START BUTTON */
+.start {
+    grid-area: start;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: 30px;
+    padding: 9px;
+    background: var(--color-secondary);
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.4rem;
+    border-radius: var(--radius);
+}
+
+.start:hover {
+    background: var(--color-highlight);
+}
+
+/* quiz.css */
+/* MAIN AREA */
+main {
+    flex: 1;
+    display: flex;
+    min-height: 0;
+    padding: 10px 24px 5px;
+}
+
+/* HIDE ALL SLIDES */
+.quiz-slide,
+.retry-screen,
+.finish-screen {
+    display: none;
+}
+
+/* SHOW QUESTION 1 BY DEFAULT */
+body:not(:has(.quiz-slide:target, .retry-screen:target, .finish-screen:target))
+#question-1 {
+    display: flex;
+}
+
+/* SHOW THE SELECTED SLIDE */
+.quiz-slide:target,
+.retry-screen:target,
+.finish-screen:target {
+    display: flex;
+}
+
+/* QUIZ PANEL */
+.quiz-slide {
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+    background-color: var(--color-primary);
+    border-radius: var(--radius);
+    padding: 20px 35px 15px;
+    text-align: center;
+    font-size: 1.2rem
+}
+
+.quiz-slide h2,
+.retry-screen h2,
+.finish-screen h2 {
+    margin: 0;
+    font-size: 3rem;
+}
+
+.quiz-slide > p {
+    margin: 5px 0;
+}
+
+hr {
+    width: 100%;
+    border: 0;
+    border-top: 2px solid var(--color-text);
+    margin: 10px 0;
+}
+
+/* ANSWER CHOICES */
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 15px;
+    flex: 1;
+    min-height: 0;
+    padding: 0 10px;
+}
+
+.choice {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1290px;
+    min-width: 0;
+    padding: 5px 10px;
+    background-color: var(--color-secondary);
+    color: var(--color-text);
+    border-radius: 20px;
+    overflow: hidden;
+    text-decoration: none;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.choice:hover {
+    transform: scale(1.04);
+}
+
+.choice:focus {
+    outline: 3px solid var(--color-text);
+    outline-offset: 3px;
+}
+
+.choice span {
+    font-size: 2.8rem;
+}
+
+.choice img {
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: containt;
+    border-radius: 25px;
+    margin: 0 auto;
+}
+
+.choice p {
+    font-size: 1.3rem;
+    margin: 5px 0;
+}
+
+/* BACK AND NEXT */
+.page-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 110px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.page-navigation a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--color-text);
+    font-size: 2rem;
+    text-decoration: none;
+}
+
+.page-navigation span {
+    font-size: 1rem;
+}
+
+.page-navigation a:hover {
+    font-weight: bold;
+}
+
+/* TRY AGAIN AND FINISH SCREENS */
+.retry-screen,
+.finish-screen {
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    background-color: var(--color-primary);
+    border-radius: var(--radius);
+    padding: 25px;
+}
+
+.retry-screen p,
+.finish-screen p {
+    font-size: 1.2rem;
+}
+
+.retry-screen a,
+.finish-screen a {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 5px;
+    background-color: var(--color-secondary);
+    color: var(--color-text);
+    border-radius: var(--radius);
+    text-decoration: none;
+}
+
+.retry-screen a:hover,
+.finish-screen a:hover {
+    font-weight: bold;
+}
+
+/* learnwords.css */
+/* MAIN AREA */
+main {
+    flex: 1;
+    display: flex;
+    min-height: 0;
+    padding: 10px 24px 5px;
+}
+
+/* HIDE ALL WORD CARDS */
+.word-card {
+    display: none;
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+    background-color: var(--color-primary);
+    border-radius: var(--radius);
+    padding: 25px 35px 15px;
+}
+
+/* SHOW LETTER A WHEN THE PAGE FIRST OPENS */
+body:not(:has(.word-card:target)) #word-a {
+    display: flex;
+}
+
+/* SHOW ONLY THE SELECTED LETTER */
+.word-card:target {
+    display: flex;
+}
+
+/* HEADING */
+.word-card h2 {
+    align-self: flex-start;
+    margin: 0;
+    font-size: 1.7rem;
+}
+
+hr {
+    width: 100%;
+    border: 0;
+    border-top: 2px solid var(--color-text);
+    margin: 18px 0;
+}
+
+/* WORD AND IMAGE */
+.word-content {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 90px;
+    width: 85%;
+    flex: 1;
+    min-height: 0;
+    margin: auto;
+}
+
+.word-content img {
+    width: 205px;
+    height: 205px;
+    object-fit: contain;
+    border-radius: 25px;
+}
+
+.word-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.word-info h3 {
+    font-size: 4rem;
+    font-weight: normal;
+    margin: 0;
+}
+
+.word-info p {
+    font-size: 4rem;
+    margin: 0;
+}
+
+/* BACK AND NEXT */
+.page-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 110px;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.page-navigation a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--color-text);
+    font-size: 2rem;
+    text-decoration: none;
+}
+
+.page-navigation span {
+    font-size: 1rem;
+}
+
+.page-navigation a:hover {
+    font-weight: bold;
+}
+
+/* learnsounds.css */
+/* MAIN */
+main {
+    flex: 1;
+    display: flex;
+    min-height: 0;
+    padding: 10px 24px 5px;
+}
+
+/* LETTER PANEL */
+.letter-focus {
+    display: none;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    min-height: 0;
+    background-color: var(--color-primary);
+    border-radius: var(--radius);
+    padding: 20px 35px;
+}
+
+/* HIDE ALL LETTERS */
+.letter-focus {
+    display: none;
+}
+
+/* SHOW LETTER A ONLY WHEN NO LETTER IS SELECTED */
+body:not(:has(.letter-focus:target)) #letter-a {
+    display: flex;
+}
+
+/* SHOW ONLY THE SELECTED LETTER */
+.letter-focus:target {
+    display: flex;
+}
+
+/* LETTER HEADING */
+.letter-focus h2 {
+    align-self: flex-start;
+    margin: 0;
+    font-size: 1.7rem;
+}
+
+.letter-focus > p {
+    align-self: flex-start;
+    margin: 8px 0;
+}
+
+hr {
+    width: 100%;
+    border: 0;
+    border-top: 2px solid var(--color-text);
+    margin: 10px 0;
+}
+
+/* PICTURE AND LETTER */
+.letter-content {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 90px;
+    width: 85%;
+    flex: 1;
+    min-height: 0;
+}
+
+.letter-content img {
+    width: 205px;
+    height: 205px;
+    object-fit: contain;
+    border-radius: 25px;
+}
+
+.letter-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.letter-info h3 {
+    font-size: 4rem;
+    font-weight: normal;
+    margin: 0;
+}
+
+.letter-info p {
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+/* AUDIO */
+.letter-focus audio {
+    width: 70%;
+    margin: 10px 0 20px;
+}
+
+/* BACK AND NEXT */
+.page-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 110px;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.page-navigation a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--color-text);
+    font-size: 2rem;
+    text-decoration: none;
+}
+
+.page-navigation span {
+    font-size: 1rem;
+}
+
+.page-navigation a:hover {
+    font-weight: bold;
+}
+
+/* learnabc.css */
+/* MAIN PAGE */
+.learnabc-page {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    padding: 8px 18px 5px;
+}
+
+/* BLUE LESSON PANEL */
+.lesson-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 0;
+    padding: 15px 25px;
+    background-color: var(--color-primary);
+    border: 2px solid var(--color-text);
+    border-radius: var(--radius);
+}
+
+/* LETTER GRID */
+.letter-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(2, minmax(80px, 1fr));
+    gap: 12px 35px;
+    min-height: 0;
+}
+
+/* LETTER BOXES */
+.letter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80px;
+    border-radius: var(--radius);
+    color: var(--color-text);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    text-align: center;
+}
+
+/* LETTER COLORS */
+.green {
+    background-color: var(--color-success);
+}
+
+.yellow {
+    background-color: var(--color-highlight);
+}
+
+.orange {
+    background-color: var(--color-secondary);
+}
+
+/* BACK AND NEXT NAVIGATION */
+.page-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 15px 0 5px;
+}
+
+.page-navigation a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--color-text);
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.page-navigation span {
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.page-navigation small {
+    font-size: 12px;
+}
+
+.page-navigation a:hover {
+    font-weight: bold;
+}
+
+/* help.css */
+/* MAIN CONTENT */
+
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: var(--space-lg) 0;
+}
+
+/* INTRODUCTION */
+
+.help-intro {
+    text-align: center;
+    background-color: var(--color-highlight);
+    padding: var(--space-lg);
+    border-radius: 20px;
+    margin-bottom: var(--space-lg);
+}
+
+.help-intro h2 {
+    font-size: 1.8rem;
+    margin-top: 0;
+}
+
+/* FAQ SECTION */
+
+.faq-section > h2 {
+    text-align: center;
+    margin-bottom: var(--space-lg);
+}
+
+.faq-card {
+    background-color: var(--color-primary);
+    border-radius: 20px;
+    padding: var(--space-md) var(--space-lg);
+    margin-bottom: var(--space-md);
+    max-height: 170px;
+}
+
+.faq-card h3 {
+    margin-top: 0;
+    font-size: 1.15rem;
+}
+
+.faq-card p {
+    margin-bottom: var(--space-sm);
+}
+
+/* FAQ LINKS */
+
+.help-link {
+    display: inline-block;
+    color: var(--color-text);
+    background-color: var(--color-highlight);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: var(--radius);
+    margin-top: var(--space-sm);
+}
+
+.help-link:hover {
+    background-color: var(--color-success);
+}
+
+/* CONTACT SECTION */
+
+.help-footer {
+    background-color: var(--color-secondary);
+    text-align: center;
+    padding: var(--space-lg);
+    border-radius: 20px;
+    margin-top: var(--space-lg);
+}
+
+.help-footer h2 {
+    margin-top: 0;
+}
+
+.contact-button {
+    display: inline-block;
+    background-color: var(--color-highlight);
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: var(--radius);
+    margin-top: var(--space-sm);
+}
+
+.contact-button:hover {
+    background-color: var(--color-success);
+}
+
+/* feedback.css */
+/* MAIN PAGE */
+.feedback-page {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    padding: 10px 18px 8px;
+}
+
+/* FEEDBACK PANEL */
+.feedback-panel {
+    flex: 1;
+    width: 100%;
+    max-width: 2250px;
+    margin: 0 auto;
+    padding: 15px 25px;
+    background-color: var(--color-primary);
+    border-radius: var(--radius);
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADING */
+.feedback-panel h2 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.intro {
+    margin: 3px 0 12px;
+    font-size: 1rem;
+}
+
+/* FEEDBACK FORM */
+.feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-group label {
+    font-size: 1.1rem;
+    padding-left: 5px;
+    font-weight: 500;
+}
+
+/* MESSAGE BOX */
+.form-group textarea {
+    width: 100%;
+    min-height: 180px;
+    padding: 14px;
+    border: 2px solid var(--color-text);
+    border-radius: var(--radius);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-main);
+    font-size: 1rem;
+    resize: vertical;
+    outline: none;
+}
+
+/* MESSAGE BOX FOCUS */
+.form-group textarea:focus {
+    border-color: var(--color-success);
+}
+
+/* SUBMIT BUTTON */
+.feedback-form button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 18px;
+    background-color: var(--color-secondary);
+    color: var(--color-text);
+    font-family: var(--font-main);
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.feedback-form button:hover {
+    background-color: var(--color-success);
+}
+
+/* contact.css */
+/* MAIN PAGE */
+.contact-page {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    padding: 10px 18px 8px;
+}
+
+/* CONTACT PANEL */
+.contact-panel {
+    flex: 1;
+    width: 100%;
+    max-width: 2250px;
+    margin: 0 auto;
+    padding: 15px 25px;
+    background-color: var(--color-primary);
+    border-radius: var(--radius);
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADING */
+.contact-panel h2 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.intro {
+    margin: 2px 0 12px;
+    font-size: 1rem;
+}
+
+/* FORM */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* FIRST AND LAST NAME */
+.name-fields {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+/* FORM GROUP */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.form-group label {
+    font-size: 1rem;
+    padding-left: 5px;
+    font-weight: 500;
+}
+
+/* INPUTS AND TEXTAREA */
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid var(--color-bg);
+    border-radius: 18px;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-main);
+    font-size: 1rem;
+    outline: none;
+}
+
+/* INPUT FOCUS */
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--color-success);
+}
+
+/* MESSAGE BOX */
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+    border-radius: var(--radius);
+}
+
+/* SUBMIT BUTTON */
+.contact-form button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 18px;
+    background-color: var(--color-secondary);
+    color: var(--color-text);
+    font-family: var(--font-main);
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: var(--color-highlight);
+}
+
+/* categories */
+/* CONTENT */
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 18px 5px;
+    gap: 8px;
+}
+
+/* INTRODUCTION */
+.intro {
+    display: grid;
+    grid-template-columns: 60% 40%;
+    align-items: center;
+    background-color: var(--color-primary);
+    border-radius: var(--radius);
+    padding: 50px 40px;
+    min-height: 190px;
+}
+
+.intro-text h2 {
+    font-size: 3rem;
+    line-height: 1.1;
+    margin: 5px 0;
+}
+
+.intro-image {
+    text-align: center;
+}
+
+.intro-image img {
+    display: block;
+    width: 100%;
+    max-width: 590px;
+    max-height: 550px;
+    object-fit: contain;
+    border-radius: 30px;
+    margin: auto;
+}
+
+/* CATEGORY TITLE */
+.category-title {
+    background-color: var(--color-secondary);
+    text-align: center;
+    border-radius: var(--radius);
+    padding: 8px;
+}
+
+.category-title h2 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+/* CATEGORY BUTTONS */
+.category-list {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px 35px;
+    min-height: 0;
+}
+
+.category {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 45px;
+    height: 100%;
+    padding: 5px 8px;
+    border-radius: var(--radius);
+    color: var(--color-text);
+    text-decoration: none;
+    font-size: 3rem;
+    text-align: center;
+}
+
+.category:hover {
+    transform: translateY(-2px);
+    font-weight: bold;
+}
+
+/* CATEGORY COLORS */
+.abc {
+    background-color: var(--color-highlight);
+}
+
+.sounds {
+    background-color: var(--color-primary);
+}
+
+.words {
+    background-color: var(--color-success);
+}
+
+.quiz {
+    background-color: var(--color-success);
+}
+
 /* FOOTER */
 footer {
     margin: 0 18px 8px;
