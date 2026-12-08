@@ -2009,7 +2009,6 @@ body.quiz-page footer p{
     }
 }
 
-
 /* ===== help.css ===== */
 :root{
     /* COLORS */
@@ -2062,6 +2061,7 @@ body.help-page img{
 }
 
 /* HEADER */
+
 body.help-page header{
     flex-shrink: 0;
     padding: 15px 20px 5px;
@@ -2073,6 +2073,7 @@ body.help-page header h1{
 }
 
 /* NAVIGATION */
+
 body.help-page nav.front{
     display: flex;
     justify-content: flex-start;
@@ -2162,6 +2163,72 @@ body.help-page .help-link:hover{
     background-color: var(--color-success);
 }
 
+/* EXTERNAL LEARNING RESOURCES */
+
+body.help-page .learning-resources{
+    width: 100%;
+    margin: var(--space-lg) auto;
+    padding: var(--space-lg);
+    background-color: var(--color-highlight);
+    border: 2px solid var(--color-border);
+    border-radius: 20px;
+}
+
+body.help-page .learning-resources h2{
+    margin-top: 0;
+    text-align: center;
+}
+
+body.help-page .resources-intro,
+body.help-page .resource-note{
+    text-align: center;
+}
+
+body.help-page .resource-list{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-md);
+    padding: 0;
+    margin: var(--space-lg) 0;
+    list-style: none;
+}
+
+body.help-page .resource-list li{
+    min-width: 0;
+    padding: var(--space-md);
+    background-color: var(--color-primary);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+body.help-page .resource-list a{
+    display: inline-block;
+    color: var(--color-text);
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+body.help-page .resource-list a:hover{
+    color: var(--color-text);
+    background-color: var(--color-highlight);
+}
+
+body.help-page .resource-list a:focus-visible{
+    outline: 3px solid var(--color-text);
+    outline-offset: 4px;
+}
+
+body.help-page .resource-list p{
+    margin: var(--space-sm) 0 0;
+}
+
+body.help-page .resource-note{
+    font-size: 0.9rem;
+    margin-bottom: 0;
+}
+
 /* CONTACT SECTION */
 
 body.help-page .help-footer{
@@ -2210,7 +2277,7 @@ body.help-page footer p{
 
 /* TABLETS */
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 768px){
 
     body.help-page header h1{
         font-size: 1.7rem;
@@ -2228,7 +2295,7 @@ body.help-page footer p{
 
 /* MOBILE PHONES */
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 480px){
 
     body.help-page header{
         padding: var(--space-md);
@@ -2253,7 +2320,8 @@ body.help-page footer p{
         padding: var(--space-md) 0;
     }
 
-    body.help-page .help-intro, body.help-page .help-footer{
+    body.help-page .help-intro,
+    body.help-page .help-footer{
         padding: var(--space-md);
     }
 
@@ -2263,6 +2331,16 @@ body.help-page footer p{
 
     body.help-page .faq-card h3{
         font-size: 1rem;
+    }
+
+    /* LEARNING RESOURCES ON MOBILE */
+
+    body.help-page .learning-resources{
+        padding: var(--space-md);
+    }
+
+    body.help-page .resource-list{
+        grid-template-columns: 1fr;
     }
 
 }
