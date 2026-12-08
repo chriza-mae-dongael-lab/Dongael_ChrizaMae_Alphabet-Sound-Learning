@@ -1,0 +1,256 @@
+:root {
+    /* COLORS */
+    --color-primary: #56B4E9;     /* Sky Blue */
+    --color-secondary: #E69F00;   /* Orange */
+    --color-bg: #FFFFFF;          /* White */
+    --color-surface: #56B4E9;     /* Sky Blue */
+    --color-text: #222222;        /* Dark Charcoal */
+    --color-border: #222222;      /* Dark Charcoal */
+    --color-success: #009E73;     /* Bluish Green */
+    --color-highlight: #F0E442;   /* Yellow */
+
+    /* TYPOGRAPHY */
+    --font-main: "Segoe UI", Arial, sans-serif;
+    --font-size-base: 1rem;
+    --font-size-title: 2rem;
+
+    /* LAYOUT */
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 32px;
+    --radius: 12px;
+    --card-width: 420px;
+}
+
+/* GENERAL SETTINGS */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-main);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+/* HEADER */
+header {
+    flex-shrink: 0;
+    padding: 15px 20px 5px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 4rem;
+}
+
+/* NAVIGATION */
+nav.front {
+    display: flex;
+    justify-content: flex-start;
+    gap: 25px;
+    padding: 5px 35px;
+    border-bottom: 2px solid var(--color-text);
+    flex-shrink: 0;
+}
+
+nav.front a {
+    color: var(--color-text);
+    text-decoration: none;
+    font-size: 20px;
+    padding: 5px 10px;
+}
+
+nav a.active {
+    font-weight: bold;
+}
+
+nav a:hover {
+    font-weight: bold;
+}
+
+/* MAIN CONTENT */
+
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: var(--space-lg) 0;
+}
+
+/* INTRODUCTION */
+
+.help-intro {
+    text-align: center;
+    background-color: var(--color-highlight);
+    padding: var(--space-lg);
+    border-radius: 20px;
+    margin-bottom: var(--space-lg);
+}
+
+.help-intro h2 {
+    font-size: 1.8rem;
+    margin-top: 0;
+}
+
+/* FAQ SECTION */
+
+.faq-section > h2 {
+    text-align: center;
+    margin-bottom: var(--space-lg);
+}
+
+.faq-card {
+    background-color: var(--color-primary);
+    border-radius: 20px;
+    padding: var(--space-md) var(--space-lg);
+    margin-bottom: var(--space-md);
+    max-height: 170px;
+}
+
+.faq-card h3 {
+    margin-top: 0;
+    font-size: 1.15rem;
+}
+
+.faq-card p {
+    margin-bottom: var(--space-sm);
+}
+
+/* FAQ LINKS */
+
+.help-link {
+    display: inline-block;
+    color: var(--color-text);
+    background-color: var(--color-highlight);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: var(--radius);
+    margin-top: var(--space-sm);
+}
+
+.help-link:hover {
+    background-color: var(--color-success);
+}
+
+/* CONTACT SECTION */
+
+.help-footer {
+    background-color: var(--color-secondary);
+    text-align: center;
+    padding: var(--space-lg);
+    border-radius: 20px;
+    margin-top: var(--space-lg);
+}
+
+.help-footer h2 {
+    margin-top: 0;
+}
+
+.contact-button {
+    display: inline-block;
+    background-color: var(--color-highlight);
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: var(--radius);
+    margin-top: var(--space-sm);
+}
+
+.contact-button:hover {
+    background-color: var(--color-success);
+}
+
+/* FOOTER */
+
+footer {
+    margin: 0 18px 8px;
+    padding: 10px;
+    background: var(--color-text);
+    color: var(--color-bg);
+    text-align: center;
+    border-radius: var(--radius);
+}
+
+footer p {
+    margin: 0;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* TABLETS */
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    .faq-card {
+        padding: var(--space-md);
+    }
+
+}
+
+/* MOBILE PHONES */
+
+@media screen and (max-width: 480px) {
+
+    header {
+        padding: var(--space-md);
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    nav {
+        gap: 4px;
+        padding: var(--space-sm);
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 0.9rem;
+    }
+
+    main {
+        width: 94%;
+        padding: var(--space-md) 0;
+    }
+
+    .help-intro,
+    .help-footer {
+        padding: var(--space-md);
+    }
+
+    .help-intro h2 {
+        font-size: 1.4rem;
+    }
+
+    .faq-card h3 {
+        font-size: 1rem;
+    }
+
+}

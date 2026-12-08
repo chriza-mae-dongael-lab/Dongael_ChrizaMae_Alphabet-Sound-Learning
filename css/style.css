@@ -72,6 +72,10 @@ nav a.active {
     font-weight: bold;
 }
 
+nav a:hover {
+    font-weight: bold;
+}
+
 /* MAIN BLUE SECTION */
 .main {
     flex: 1;

@@ -69,8 +69,11 @@ nav.front a {
     padding: 5px 10px;
 }
 
-nav.front a:hover,
-nav.front a.active {
+nav a.active {
+    font-weight: bold;
+}
+
+nav a:hover {
     font-weight: bold;
 }
 
