@@ -1,0 +1,232 @@
+:root {
+    /* COLORS */
+    --color-primary: #56B4E9;     /* Sky Blue */
+    --color-secondary: #E69F00;   /* Orange */
+    --color-bg: #FFFFFF;          /* White */
+    --color-surface: #56B4E9;     /* Sky Blue */
+    --color-text: #222222;        /* Dark Charcoal */
+    --color-border: #222222;      /* Dark Charcoal */
+    --color-success: #009E73;     /* Bluish Green */
+    --color-highlight: #F0E442;   /* Yellow */
+
+    /* TYPOGRAPHY */
+    --font-main: "Segoe UI", Arial, sans-serif;
+    --font-size-base: 1rem;
+    --font-size-title: 2rem;
+
+    /* LAYOUT */
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 32px;
+    --radius: 12px;
+    --card-width: 420px;
+}
+
+/* GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-main);
+}
+
+.frontpage {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+header {
+    padding: 15px 20px 5px;
+    background: var(--color-bg);
+}
+
+header h1 {
+    font-size: 4rem;
+    margin: 0;
+}
+
+/* NAVIGATION */
+nav.front {
+    display: flex;
+    justify-content: flex-start;
+    gap: 45px;
+    padding: 5px 35px;
+    border-bottom: 2px solid var(--color-border);
+}
+
+nav a {
+    color: var(--color-text);
+    text-decoration: none;
+    font-size: 20px;
+    padding: 5px 10px;
+    font-weight: normal;
+}
+
+nav a.active {
+    font-weight: bold;
+}
+
+nav a:hover {
+    font-weight: bold;
+}
+
+
+
+/* HOW TO LEARN A LETTER INFOGRAPHIC */
+
+.learning-guide {
+    width: 95%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: var(--color-surface);
+    border: 2px solid var(--color-border);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.learning-guide h2 {
+    font-size: var(--font-size-title);
+    margin-top: 0;
+}
+
+.guide-intro {
+    margin-bottom: 30px;
+}
+
+/* FOUR STEPS */
+
+.guide-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.guide-step {
+    background-color: var(--color-secondary);
+    border-radius: 20px;
+    padding: 25px 18px;
+    min-height: 220px;
+}
+
+.step-number {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 55px;
+    height: 55px;
+    background-color: var(--color-highlight);
+    border: 2px solid var(--color-border);
+    border-radius: 50%;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.guide-step h3 {
+    font-size: 1.1rem;
+    margin: 15px 0 10px;
+}
+
+.guide-step p {
+    margin: 0;
+}
+
+/* TEXT EXPLANATION */
+
+.guide-explanation {
+    background-color: var(--color-highlight);
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.guide-explanation h3 {
+    margin-top: 0;
+}
+
+/* START BUTTON */
+.start {
+    grid-area: start;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: 30px;
+    padding: 9px;
+    background: var(--color-secondary);
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.4rem;
+    border-radius: var(--radius);
+}
+
+.start:hover {
+    background: var(--color-highlight);
+}
+
+/* FOOTER */
+footer {
+    margin: 0 18px 8px;
+    padding: 10px;
+    background: var(--color-text);
+    color: var(--color-bg);
+    text-align: center;
+    border-radius: var(--radius);
+}
+
+footer p {
+    margin: 0;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* TABLETS */
+
+@media screen and (max-width: 900px) {
+
+    .guide-steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* MOBILE PHONES */
+
+@media screen and (max-width: 480px) {
+
+    .learning-guide {
+        width: 94%;
+        padding: 18px;
+    }
+
+    .learning-guide h2 {
+        font-size: 1.5rem;
+    }
+
+    .guide-steps {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .guide-step {
+        min-height: auto;
+        padding: 25px 18px;
+    }
+
+    .guide-explanation {
+        padding: 18px;
+    }
+
+}

@@ -63,7 +63,17 @@ A Help / FAQ link is included to provide assistance throughout the website.
 - Keep HTML structure valid and organized.
 - Use appropriate labels for form controls.
 
-## 8. Persuasive Design Goal
+## 8. Design Trade-offs
+
+Trade-off 1: Colorful Appearance vs. Readability
+
+Bright colors make the website more engaging for children. However, excessive use of bright colors may distract users. To address this, bright colors are mainly used for highlights, buttons, and important visual elements.
+
+Trade-off 2: Multimedia Content vs. Loading Performance
+
+Images and audio make learning more interactive. However, large media files may slow down the website. Image compression and appropriately sized audio files help balance engagement and performance.
+
+## 9. Persuasive Design Goal
 
 The main goal is to encourage children to explore and practice early literacy skills.
 
