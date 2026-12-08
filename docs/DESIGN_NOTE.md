@@ -35,13 +35,13 @@ The website uses simple and readable fonts to help young learners understand ins
 - Base font size: 1rem
 - Title font size: 2rem
 
-## 6. Navigation Design
+## 5. Navigation Design
 
 The navigation provides access to the main sections of the website.
 The current page should be visually indicated in the navigation so users can identify where they are.
 A Help / FAQ link is included to provide assistance throughout the website.
 
-## 7. Accessibility Considerations (POUR)
+## 6. Accessibility Considerations (POUR)
 
 ### Perceivable
 - Use descriptive alternative text for meaningful images.
@@ -63,7 +63,7 @@ A Help / FAQ link is included to provide assistance throughout the website.
 - Keep HTML structure valid and organized.
 - Use appropriate labels for form controls.
 
-## 8. Design Trade-offs
+## 7. Design Trade-offs
 
 Trade-off 1: Colorful Appearance vs. Readability
 
@@ -73,7 +73,7 @@ Trade-off 2: Multimedia Content vs. Loading Performance
 
 Images and audio make learning more interactive. However, large media files may slow down the website. Image compression and appropriately sized audio files help balance engagement and performance.
 
-## 9. Persuasive Design Goal
+## 8. Persuasive Design Goal
 
 The main goal is to encourage children to explore and practice early literacy skills.
 

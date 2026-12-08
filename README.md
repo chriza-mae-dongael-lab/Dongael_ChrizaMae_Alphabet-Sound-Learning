@@ -50,14 +50,6 @@ Dongael_ChrizaMae_Alphabet & Sound Learning Theme/
 | 
 ├── css/
 |   └── style.css
-|   ├── categories.css
-|   ├── learnabc.css
-|   ├── learnsounds.css
-|   ├── learnwords.css
-|   ├── quiz.css
-|   ├── contact.css
-|   ├── feedback.css
-|   ├── help.css
 |   
 ├── images/
 |    └── 68 images
